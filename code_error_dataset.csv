@@ -1,0 +1,21 @@
+code,label
+"def add(a, b):
+    return a + b",no_error
+"def add(a, b)
+    return a + b",syntax_error
+"if True:
+  print('yes')
+ print('oops')",indentation_error
+"x = 10
+if x > 5:
+    print('Large')",no_error
+"def multiply(a, b):
+    return a * 'b'",type_error
+"def foo():
+print('Hello')",indentation_error
+"for i in range(5):
+    print(i)",no_error
+"for i in range(5)
+print(i)",syntax_error
+"x = '5'
+y = x + 2",type_error

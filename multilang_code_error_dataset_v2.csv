@@ -1,0 +1,114 @@
+code,label,language
+"def add(a, b)
+    return a + b",syntax_error,python
+"<html>
+  <head>
+<title>Title</title>
+ </head>
+</html>",indentation_error,html
+<img src='img.jpg',syntax_error,html
+"class Test {
+ public void foo() {
+System.out.println(""Hi"");}}",indentation_error,java
+"int x = ""hello"";",type_error,java
+"int[] arr = ""wrong"";",type_error,java
+<table><tr><td>Data</td></tr></table>,no_error,html
+"public class B {
+public static void main(String[] args) {
+System.out.println(""Bad"");}}",indentation_error,java
+"for i in range(5):
+print(i)",indentation_error,python
+<a href='link.html'>Click</a>,no_error,html
+int x = ;,syntax_error,java
+"int[] arr = {1, 2, 3};
+for (int a : arr) {
+ System.out.println(a); }",no_error,java
+"x = '5'
+y = x + 2",type_error,python
+"def greet(name):
+    print(f'Hello {name}')",no_error,python
+<ul><li>Item 1</li><li>Item 2</li></ul>,no_error,html
+x = 10 + None,type_error,python
+"String s = ""Hello"";
+System.out.println(s);",no_error,java
+"<body>
+<h1>Title</h1>
+    <p>Para</p>
+ </body>",indentation_error,html
+"x = [1, 2, 3]
+y = x + 5",type_error,python
+x = 5 if x > 2 print(x),syntax_error,python
+"if True:
+ print('yes')
+  print('no')",indentation_error,python
+"<table>
+<tr>
+<td>Row</td>
+</tr>
+   </table>",indentation_error,html
+"numbers = [1, 2, 3]
+for n in numbers:
+    print(n)",no_error,python
+len(5),type_error,python
+"def:
+    pass",syntax_error,python
+"while (true) {
+System.out.println(""loop"");
+ System.out.println(""again""); }",indentation_error,java
+print('Hello,syntax_error,python
+"int x = 5;
+if (x > 0) {
+ System.out.println(x);
+}",no_error,java
+"def add(a, b):
+    return a + b",no_error,python
+"def foo():
+    x = 10
+      print(x)",indentation_error,python
+"for i in range(3):
+    print(i)",no_error,python
+"for (int i = 0; i < 3; i++) {
+ System.out.println(i); }",no_error,java
+String s = 10;,type_error,java
+"def greet():
+print('Hello')",indentation_error,python
+"<div>
+<p>Text</div>
+</p>",indentation_error,html
+<html><body><h1>Hello</body></html>,syntax_error,html
+"x = 5
+if x > 3:
+    print('Big')",no_error,python
+"System.out.println(""Hello""",syntax_error,java
+"<ul>
+<li>Item 1</li>
+  <li>Item 2</li>
+   </ul>",indentation_error,html
+if x > 5 { System.out.println(x); },syntax_error,java
+"if x > 0:
+   y = 2
+     z = 3",indentation_error,python
+boolean flag = 5;,type_error,java
+<html><body><h1>Welcome</h1></body></html>,no_error,html
+"double d = ""3.14"";",type_error,java
+<div><p>Hello World</p></div>,no_error,html
+"public class A {
+ public static void main(String[] args) {
+ System.out.println(""Hi"") }",syntax_error,java
+"if (true) {
+System.out.println(""ok"");
+    System.out.println(""not aligned"");}",indentation_error,java
+"def mul(a, b):
+    return a * 'b'",type_error,python
+<html><body><h2>Heading,syntax_error,html
+"for (int i = 0; i < 5; i++) {
+  System.out.println(i);
+System.out.println(i + 1);}",indentation_error,java
+<div><span>Oops</div>,syntax_error,html
+public void method(String[] args { },syntax_error,java
+"public class A {
+ public static void main(String[] args) {
+ System.out.println(""Hi""); } }",no_error,java
+"for in range(3):
+    print(i)",syntax_error,python
+<p>Missing close,syntax_error,html
