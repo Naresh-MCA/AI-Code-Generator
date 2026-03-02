@@ -11,7 +11,7 @@ users = {}
 # Set your Gemini API key
 
 #genai.configure(api_key=os.getenv("GEMINI_API_KEY"))
-genai.configure(api_key="AIzaSyBzzYrjEdJ0m3zAvlP9J0y4DzXht8u-GaQ")
+genai.configure(api_key="Api key paste here")
 
 model = genai.GenerativeModel("gemini-1.5-flash")
 
